@@ -1,0 +1,104 @@
+absl-py==2.1.0
+aiohttp==3.9.5
+aiosignal==1.3.1
+async-timeout==4.0.3
+attrs==23.2.0
+av==9.2.0
+cachetools==5.3.3
+certifi==2024.2.2
+cffi==1.15.1
+cfgv==3.4.0
+charset-normalizer==3.3.2
+cmake==3.29.2
+colorama==0.4.6
+contourpy==1.3.1
+cycler==0.12.1
+distlib==0.3.8
+exceptiongroup==1.2.1
+expecttest==0.2.1
+filelock==3.14.0
+fonttools==4.56.0
+frozenlist==1.4.1
+fsspec==2024.3.1
+google-auth==2.29.0
+google-auth-oauthlib==0.4.6
+grpcio==1.63.0
+habana-media-loader==1.15.1.15
+habana-pyhlml==1.15.1.15
+habana-torch-dataloader @ file:///tmp/tmp.5raBIUJfCK/habana_torch_dataloader-1.15.1.15-cp310-cp310-linux_x86_64.whl#sha256=a91a539f1098b3c90e0c5831d6f961fcee6c2fddf371b247bd2f1485a493b735
+habana-torch-plugin @ file:///tmp/tmp.5raBIUJfCK/habana_torch_plugin-1.15.1.15-cp310-cp310-linux_x86_64.whl#sha256=ad2979ac04fd02a760371f12a5e42ef7bba123d37d0b26436a0abd4df2221050
+habana_gpu_migration @ file:///tmp/tmp.5raBIUJfCK/habana_gpu_migration-1.15.1.15-cp310-cp310-linux_x86_64.whl#sha256=59969724e0fe68c2c368967d79529bdcc9577d24fd0f27d952ac3940976af56b
+habana_quantization_toolkit @ file:///tmp/tmp.5raBIUJfCK/habana_quantization_toolkit-1.15.1.15-py3-none-any.whl#sha256=adb5b96077ef3434a6b719e16818c1baa9ea199c841cd96affd982f9003d41aa
+huggingface-hub==0.28.1
+identify==2.5.36
+idna==3.7
+iniconfig==2.0.0
+Jinja2==3.1.4
+kiwisolver==1.4.8
+lightning==2.2.0.post0
+lightning-habana==1.4.0
+lightning-utilities==0.11.2
+Markdown==3.6
+MarkupSafe==2.1.5
+matplotlib==3.10.0
+mpi4py==3.1.4
+mpmath==1.3.0
+multidict==6.0.5
+networkx==3.3
+ninja==1.11.1.1
+nodeenv==1.8.0
+numpy==1.23.5
+oauthlib==3.2.2
+packaging==24.0
+pandas==2.0.1
+pathspec==0.12.1
+perfetto==0.7.0
+pillow==11.1.0
+Pillow-SIMD==7.0.0.post3
+platformdirs==4.2.1
+pluggy==1.5.0
+pre-commit==3.3.3
+pretty-errors==1.2.25
+protobuf==3.20.3
+pyasn1==0.6.0
+pyasn1_modules==0.4.0
+pybind11==2.10.4
+pycparser==2.22
+pydantic==1.10.13
+pynvml==8.0.4
+pyparsing==3.2.1
+pytest==8.2.0
+python-dateutil==2.9.0.post0
+pytorch-lightning==2.2.4
+pytz==2024.1
+PyYAML==6.0
+regex==2023.5.5
+requests==2.31.0
+requests-oauthlib==2.0.0
+rsa==4.9
+safetensors==0.5.2
+six==1.16.0
+symengine==0.11.0
+sympy==1.12
+tdqm==0.0.1
+tensorboard==2.11.2
+tensorboard-data-server==0.6.1
+tensorboard-plugin-wit==1.8.1
+tokenizers==0.15.2
+tomli==2.0.1
+torch @ file:///tmp/tmp.5raBIUJfCK/torch-2.2.0a0%2Bgit8964477-cp310-cp310-linux_x86_64.whl#sha256=fe3b24f994c5e69f45942fb7def7f7e1b3617c20471f3fcadd16e4c7c85fb697
+torch_tb_profiler @ file:///tmp/tmp.5raBIUJfCK/torch_tb_profiler-0.4.0-py3-none-any.whl#sha256=beb6a5fcccc96a322ff56c920a086758f7beec7872779e53ec1ecf6ca2af9e8b
+torchaudio @ file:///tmp/tmp.5raBIUJfCK/torchaudio-2.2.0%2B08901ad-cp310-cp310-linux_x86_64.whl#sha256=7b1da0ba47030699313d4788efb679283624649a3830a99764db8364526354cf
+torchdata @ file:///tmp/tmp.5raBIUJfCK/torchdata-0.7.1%2B5e6f7b7-py3-none-any.whl#sha256=98478941a3a1031399d3c21d846780030c347403f2c763b188da3f3bedc65174
+torchmetrics==1.4.0
+torchtext @ file:///tmp/tmp.5raBIUJfCK/torchtext-0.17.0%2B400da5c-cp310-cp310-linux_x86_64.whl#sha256=4ecd710a306bb692d6df8b54f3b2fa9bf8cf1e3f644a91ec8b367a905e5b03e6
+torchvision @ file:///tmp/tmp.5raBIUJfCK/torchvision-0.17.0%2Bb2383d4-cp310-cp310-linux_x86_64.whl#sha256=7c706771a05199faad7bd16d0847e5144b6f916a064a30ecc9f7fc9c576d0161
+tqdm==4.66.4
+transformers==4.38.0
+typing_extensions==4.11.0
+tzdata==2024.1
+urllib3==1.26.18
+virtualenv==20.26.1
+Werkzeug==3.0.3
+yamllint==1.35.1
+yarl==1.9.4
